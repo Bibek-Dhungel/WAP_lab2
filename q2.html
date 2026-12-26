@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC081BCT012</title>
+</head>
+<body>
+    <p id="demo">Welcome to JavaScript Lab</p>
+
+    <label>Enter a text</label>
+    <input type="text" id="newtext">
+
+    <button onclick="ChangeText()">Change Text</button>
+    <button onclick="ChangeColor()">Change Color</button>
+
+    <script>
+        function ChangeText() {
+            let Text = document.getElementById("newtext").value;
+            document.getElementById("demo").innerHTML = Text;
+        }
+
+        function ChangeColor() {
+            let p = document.getElementById("demo");
+
+            if (p.style.color == '' || p.style.color == 'blue') {
+                p.style.color = "red";
+            }
+            else {
+                p.style.color = "blue";
+            }
+        }
+    </script>
+</body>
+</html>
